@@ -1,5 +1,6 @@
 {
   "name": "charlesra-mods",
+  "description": "Session labels, the Catppuccin theme and plan cards for Claude Code",
   "owner": { "name": "Charles Raimbault", "url": "https://github.com/CharlesRA" },
   "plugins": [
     {

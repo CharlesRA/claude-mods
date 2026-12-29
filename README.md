@@ -1,15 +1,36 @@
 # claude-mods
 
-My plugins for Claude Code. Each one has its own repository; this one presents them and installs them all from one marketplace.
+Plugins for Claude Code. Each one has its own repository; this one presents them and installs them
+from a single marketplace.
+
+| | |
+|---|---|
+| [**session-labels**](https://github.com/CharlesRA/session-labels) | Linear-style labels for your sessions in the desktop app |
+| [**catppuccin-desktop**](https://github.com/CharlesRA/catppuccin-desktop) | The Catppuccin theme for the desktop app, light and dark |
+| [**plan-card**](https://github.com/CharlesRA/plan-card) | Your implementation plan as a card in the pull request |
+
+## Install
+
+Add the marketplace once:
+
+```bash
+claude plugin marketplace add CharlesRA/claude-mods
+```
+
+Then install the plugins you want with the commands below. In the desktop app, it is **+** next to
+the message box, then Plugins, Add marketplace, `CharlesRA/claude-mods`.
 
 ## [session-labels](https://github.com/CharlesRA/session-labels)
 
-Linear-style colored labels for your sessions in the desktop app. Label a session above the message box or with `/label`, see its dots in the sidebar, and find sessions by label in a pane.
+Label a session above the message box or with `/label`, see its color in the sidebar, and find
+sessions by label in a pane.
 
-```
-🟣🔴 Task detail            ● Review  ● Bug   [+ Label]
-🟢 Catppuccin theme
-```
+<a href="https://github.com/CharlesRA/session-labels">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CharlesRA/session-labels/main/docs/pane-dark.png">
+    <img src="https://raw.githubusercontent.com/CharlesRA/session-labels/main/docs/pane-light.png" width="480" alt="The Labels pane: sessions with their state, last activity and labels">
+  </picture>
+</a>
 
 ```bash
 claude plugin install session-labels@charlesra-mods
@@ -17,7 +38,11 @@ claude plugin install session-labels@charlesra-mods
 
 ## [catppuccin-desktop](https://github.com/CharlesRA/catppuccin-desktop)
 
-The Catppuccin theme for the desktop app: Latte in light mode, Mocha in dark mode. It covers the interface, code highlighting and git colors.
+Latte in light mode, Mocha in dark mode: the interface, code highlighting, diffs and git states.
+
+<a href="https://github.com/CharlesRA/catppuccin-desktop">
+  <img src="https://raw.githubusercontent.com/CharlesRA/catppuccin-desktop/main/docs/preview.png" width="640" alt="A Claude Code session, half in Catppuccin Latte and half in Catppuccin Mocha">
+</a>
 
 ```bash
 claude plugin install catppuccin-desktop@charlesra-mods
@@ -25,18 +50,19 @@ claude plugin install catppuccin-desktop@charlesra-mods
 
 ## [plan-card](https://github.com/CharlesRA/plan-card)
 
-Turns the implementation plan you validated with Claude into a card that reviewers read in ten seconds, right in the merge or pull request description.
+Turns the implementation plan you validated with Claude into a card that reviewers read in ten
+seconds, right in the pull or merge request description.
+
+<a href="https://github.com/CharlesRA/plan-card">
+  <img src="https://raw.githubusercontent.com/CharlesRA/plan-card/main/docs/example.png" width="640" alt="A plan card: steps on a route map by area, technical choices, scope decisions and deviations">
+</a>
 
 ```bash
 claude plugin install plan-card@charlesra-mods
 ```
 
-## Install
+<sub>The images are drawings or examples with made-up data.</sub>
 
-Add the marketplace once, then install the plugins you want with the commands above:
+## License
 
-```bash
-claude plugin marketplace add CharlesRA/claude-mods
-```
-
-In the desktop app: **+** next to the message box, then Plugins, Add marketplace, `CharlesRA/claude-mods`.
+[MIT](LICENSE). Each plugin has its own license file. Not affiliated with Anthropic.
