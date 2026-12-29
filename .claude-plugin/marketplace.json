@@ -1,0 +1,16 @@
+{
+  "name": "charlesra-mods",
+  "owner": { "name": "Charles Raimbault" },
+  "plugins": [
+    {
+      "name": "session-labels",
+      "source": "./plugins/session-labels",
+      "description": "Labels colorés façon Linear sur les sessions de l'app desktop"
+    },
+    {
+      "name": "catppuccin-desktop",
+      "source": "./plugins/catppuccin-desktop",
+      "description": "Thème Catppuccin pour l'app desktop : Latte en clair, Mocha en sombre"
+    }
+  ]
+}
