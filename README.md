@@ -1,42 +1,42 @@
 # claude-mods
 
-Mes plugins pour l'app desktop Claude Code.
+My plugins for Claude Code. Each one has its own repository; this one presents them and installs them all from one marketplace.
 
-| Plugin | Ce qu'il fait |
-|---|---|
-| [`session-labels`](plugins/session-labels) | Des labels colorés façon Linear sur les sessions, et un panneau pour retrouver les sessions par label |
-| [`catppuccin-desktop`](plugins/catppuccin-desktop) | Le thème Catppuccin : Latte en mode clair, Mocha en mode sombre |
+## [session-labels](https://github.com/CharlesRA/session-labels)
 
-## Installer
+Linear-style colored labels for your sessions in the desktop app. Label a session above the message box or with `/label`, see its dots in the sidebar, and find sessions by label in a pane.
 
-Depuis un shell :
+```
+🟣🔴 Task detail            ● Review  ● Bug   [+ Label]
+🟢 Catppuccin theme
+```
 
 ```bash
-claude plugin marketplace add CharlesRA/claude-mods
 claude plugin install session-labels@charlesra-mods
+```
+
+## [catppuccin-desktop](https://github.com/CharlesRA/catppuccin-desktop)
+
+The Catppuccin theme for the desktop app: Latte in light mode, Mocha in dark mode. It covers the interface, code highlighting and git colors.
+
+```bash
 claude plugin install catppuccin-desktop@charlesra-mods
 ```
 
-Dans l'app : **+** à côté de la zone de saisie, puis Plugins, Add marketplace, `CharlesRA/claude-mods`.
+## [plan-card](https://github.com/CharlesRA/plan-card)
 
-Un plugin installé s'active dans les sessions ouvertes ensuite.
-
-## session-labels
-
-- Au-dessus de la zone de saisie : les labels de la session, et **+ Label** pour en cocher ou en créer un.
-- `/label review bug` ajoute ou retire des labels. Une virgule sépare les noms qui contiennent des espaces.
-- `/labels` ouvre le panneau : filtrer les sessions par label, cliquer pour en ouvrir une, renommer, recolorer ou supprimer un label.
-- Chaque label ajoute une pastille (🟣🔴) en tête du titre de la session, visible dans la barre latérale. Le panneau permet de les désactiver.
-
-Limites :
-
-- macOS et Claude Code 2.1.358 ou plus récent ; inactif dans le terminal.
-- Si tu as renommé une session toi-même, l'app peut demander ton accord avant de changer son titre.
-- Un label posé dans une session apparaît dans le panneau d'une autre à sa prochaine ouverture, ou à la fin du tour en cours.
-
-## Développer
+Turns the implementation plan you validated with Claude into a card that reviewers read in ten seconds, right in the merge or pull request description.
 
 ```bash
-claude plugin validate plugins/session-labels
-claude plugin test plugins/session-labels
+claude plugin install plan-card@charlesra-mods
 ```
+
+## Install
+
+Add the marketplace once, then install the plugins you want with the commands above:
+
+```bash
+claude plugin marketplace add CharlesRA/claude-mods
+```
+
+In the desktop app: **+** next to the message box, then Plugins, Add marketplace, `CharlesRA/claude-mods`.

@@ -1,16 +1,24 @@
 {
   "name": "charlesra-mods",
-  "owner": { "name": "Charles Raimbault" },
+  "owner": { "name": "Charles Raimbault", "url": "https://github.com/CharlesRA" },
   "plugins": [
     {
       "name": "session-labels",
-      "source": "./plugins/session-labels",
-      "description": "Labels colorés façon Linear sur les sessions de l'app desktop"
+      "description": "Linear-style colored labels for Claude Code desktop sessions.",
+      "source": { "source": "github", "repo": "CharlesRA/session-labels" },
+      "homepage": "https://github.com/CharlesRA/session-labels"
     },
     {
       "name": "catppuccin-desktop",
-      "source": "./plugins/catppuccin-desktop",
-      "description": "Thème Catppuccin pour l'app desktop : Latte en clair, Mocha en sombre"
+      "description": "Catppuccin theme for the Claude Code desktop app: Latte in light mode, Mocha in dark mode.",
+      "source": { "source": "github", "repo": "CharlesRA/catppuccin-desktop" },
+      "homepage": "https://github.com/CharlesRA/catppuccin-desktop"
+    },
+    {
+      "name": "plan-card",
+      "description": "Turn a validated implementation plan into a route-map card for merge and pull request descriptions.",
+      "source": { "source": "github", "repo": "CharlesRA/plan-card" },
+      "homepage": "https://github.com/CharlesRA/plan-card"
     }
   ]
 }
