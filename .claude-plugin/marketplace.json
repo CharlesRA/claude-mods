@@ -1,6 +1,6 @@
 {
   "name": "charlesra-mods",
-  "description": "Session labels, the Catppuccin theme and plan cards for Claude Code",
+  "description": "Session labels, the Catppuccin theme, notification cards and plan cards for Claude Code",
   "owner": { "name": "Charles Raimbault", "url": "https://github.com/CharlesRA" },
   "plugins": [
     {
@@ -14,6 +14,12 @@
       "description": "Catppuccin theme for the Claude Code desktop app: Latte in light mode, Mocha in dark mode.",
       "source": { "source": "github", "repo": "CharlesRA/catppuccin-desktop" },
       "homepage": "https://github.com/CharlesRA/catppuccin-desktop"
+    },
+    {
+      "name": "catppuccin-notifs",
+      "description": "Catppuccin cards above the message box when another Claude Code desktop session needs you, fails or finishes.",
+      "source": { "source": "github", "repo": "CharlesRA/catppuccin-notifs" },
+      "homepage": "https://github.com/CharlesRA/catppuccin-notifs"
     },
     {
       "name": "plan-card",
