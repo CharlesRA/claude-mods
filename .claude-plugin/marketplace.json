@@ -1,6 +1,6 @@
 {
   "name": "charlesra-mods",
-  "description": "Session labels, the Catppuccin theme, notification cards and plan cards for Claude Code",
+  "description": "Session labels, the Catppuccin theme, notification cards, color swatches and plan cards for Claude Code",
   "owner": { "name": "Charles Raimbault", "url": "https://github.com/CharlesRA" },
   "plugins": [
     {
@@ -20,6 +20,12 @@
       "description": "Catppuccin cards above the message box when another Claude Code desktop session needs you, fails or finishes.",
       "source": { "source": "github", "repo": "CharlesRA/catppuccin-notifs" },
       "homepage": "https://github.com/CharlesRA/catppuccin-notifs"
+    },
+    {
+      "name": "pigment-cc",
+      "description": "See the color behind every color code in Claude's replies and file edits, CSS variables included.",
+      "source": { "source": "github", "repo": "CharlesRA/pigment-cc" },
+      "homepage": "https://github.com/CharlesRA/pigment-cc"
     },
     {
       "name": "plan-card",
