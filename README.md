@@ -3,12 +3,19 @@
 Plugins for Claude Code. Each one has its own repository; this one presents them and installs them
 from a single marketplace.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CharlesRA/CharlesRA/main/assets/desk-dark.svg">
+  <img src="https://raw.githubusercontent.com/CharlesRA/CharlesRA/main/assets/desk-light.svg" width="100%" alt="A drawing of a Claude Code session where each plugin outlines what it adds: session-labels in the sidebar, catppuccin-desktop around the window, catppuccin-notifs above the message box, vibing-tv in a browser window and plan-card beside it">
+</picture>
+
 | | |
 |---|---|
 | [**session-labels**](https://github.com/CharlesRA/session-labels) | Linear-style labels for your sessions in the desktop app |
 | [**catppuccin-desktop**](https://github.com/CharlesRA/catppuccin-desktop) | The Catppuccin theme for the desktop app, light and dark |
 | [**catppuccin-notifs**](https://github.com/CharlesRA/catppuccin-notifs) | Notification cards in the desktop app when another session needs you |
 | [**plan-card**](https://github.com/CharlesRA/plan-card) | Your implementation plan as a card in the pull request |
+
+[vibing-tv](https://github.com/CharlesRA/vibing-tv#install), also in the picture, installs from its own repository.
 
 ## Install
 
